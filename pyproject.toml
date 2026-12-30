@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "catering-plate-guard"
+version = "0.1.0"
+description = "Offline catering booking audit: minimum plates, extra plates, VAT/service ambiguity, advance, final-count lock, waiters, margin and cancellation refunds."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Abu Samet Ibna Haque"}]
+[project.scripts]
+catering-plate-guard = "catering_plate_guard.cli:main"
+[tool.setuptools.packages.find]
+include = ["catering_plate_guard*"]
