@@ -1,0 +1,5 @@
+booking_id,client,phone,event_date,venue,menu,guests_booked,guests_final,guests_actual,minimum_guests,rate_per_plate,extra_plate_rate,vat_percent,service_percent,vat_included,advance_due,advance_paid,advance_due_date,balance_paid,final_count_deadline,final_count_locked,waiters,cost_per_plate,status,cancellation_fee_percent,refund_paid
+BK-001,Fictional Rahman Family,01700000001,2027-01-15,Fictional Community Hall,"Kacchi, borhani, firni",500,480,,500,950,950,15,0,no,200000,200000,2026-12-20,0,2027-01-10,yes,20,700,booked,,
+BK-002,Fictional Akter Family,01700000002,2027-01-08,Fictional Convention Hall,,300,,,300,700,,15,5,,100000,40000,2026-12-25,0,2027-01-03,no,6,650,booked,,
+BK-003,Fictional Chowdhury Office,01700000003,2026-12-20,Fictional Rooftop,"Polao, roast, salad",200,,260,200,600,650,0,0,yes,50000,50000,2026-12-10,70000,2026-12-17,yes,11,420,completed,,
+BK-004,Fictional Das Family,01700000004,2027-02-01,Fictional Garden,,400,,,350,800,800,0,0,yes,150000,150000,2026-12-15,0,2027-01-27,no,16,600,cancelled,10,0
